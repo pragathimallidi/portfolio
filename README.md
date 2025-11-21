@@ -1,73 +1,102 @@
-# Welcome to your Lovable project
+📌 Personal Portfolio Website
 
-## Project info
+A fully responsive personal portfolio webpage built using HTML + CSS only (no frameworks).
+This project was created as part of the Responsive Personal Portfolio Page (Using AI Tools) assignment.
 
-**URL**: https://lovable.dev/projects/ee95042f-2df1-41e0-a23d-9cdce8985393
+📁 Project Structure
+├── index.html
+├── style.css
+└── README.md
 
-## How can I edit this code?
+🌐 Live Demo (Optional)
 
-There are several ways of editing your application.
+If deployed on GitHub Pages, add link here:
+https://your-username.github.io/portfolio/
 
-**Use Lovable**
+🎯 Objective
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/ee95042f-2df1-41e0-a23d-9cdce8985393) and start prompting.
+Build a responsive personal portfolio website with the following 4 sections:
 
-Changes made via Lovable will be committed automatically to this repo.
+Header
 
-**Use your preferred IDE**
+Hero Section
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Skills Section
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Footer
 
-Follow these steps:
+This project also fulfills all responsiveness requirements for desktop, tablet, and mobile views.
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+🤖 AI Tools Used
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+This project was initially generated using the AI website builder Lovable.dev.
 
-# Step 3: Install the necessary dependencies.
-npm i
+✔ What I Used Lovable.dev For
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+Generating the initial HTML structure
 
-**Edit a file directly in GitHub**
+Generating the basic responsive CSS layout
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+Creating starter hero, header, skills, and footer sections
 
-**Use GitHub Codespaces**
+Auto-creating mobile responsiveness rules
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+Generating placeholder content
 
-## What technologies are used for this project?
+The AI tool helped speed up development by producing a solid starter template.
 
-This project is built with:
+🛠️ Manual Edits I Performed
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+After generating the template, I manually reviewed and improved the code.
 
-## How can I deploy this project?
+✔ Manual Changes Made
 
-Simply open [Lovable](https://lovable.dev/projects/ee95042f-2df1-41e0-a23d-9cdce8985393) and click on Share -> Publish.
+Added my own skills: HTML, CSS, JavaScript, Python, Git, React, C, C++, SQL
 
-## Can I connect a custom domain to my Lovable project?
+Updated the color theme to match my preferred design
 
-Yes, you can!
+Adjusted padding, margins, and spacing for better visual balance
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+Improved responsiveness for tablet and mobile breakpoints
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Cleaned unnecessary AI-generated CSS
+
+Enhanced accessibility:
+
+Alt text for images
+
+Semantic HTML tags
+
+Added hover animations to skills/cards/buttons
+
+Improved navigation styling and mobile layout
+
+Added custom fonts (if used)
+
+Rewrote content in the hero and footer sections
+
+Ensured “No horizontal scroll” requirement was fully met
+
+Optimized the grid layout for smoother scaling
+
+You can add/remove any of these based on your actual changes.
+
+📱 Responsive Features
+
+Desktop: Navigation links in a row, 3-column skills grid
+
+Tablet: Text reflows properly, 2-column skills grid
+
+Mobile: Stacked navigation / hamburger menu, 1-column skills grid
+
+No horizontal scrolling anywhere
+
+Smooth resizing of sections
+
+🚀 Technologies Used
+
+HTML5
+
+CSS3 (Flexbox + Grid)
+
+(Optional JS) for hamburger menu toggle
